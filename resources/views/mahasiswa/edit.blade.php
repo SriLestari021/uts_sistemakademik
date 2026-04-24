@@ -2,7 +2,7 @@
     <div style="background:#f4f7ff; min-height:100vh; padding:40px; color:#111827;">
         <div style="max-width:700px; margin:0 auto; background:white; border-radius:18px; padding:28px; box-shadow:0 10px 25px rgba(0,0,0,0.06);">
 
-            <h2 style="font-size:24px; font-weight:bold;">Tambah Mahasiswa</h2>
+            <h2 style="font-size:24px; font-weight:bold;">Edit Mahasiswa</h2>
             <p style="color:#64748b; margin-bottom:25px;">Isi data mahasiswa</p>
 
             <form action="{{ route('mahasiswa.store') }}" method="POST">
