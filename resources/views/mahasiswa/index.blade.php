@@ -56,3 +56,13 @@
         </div>
     </div>
 </x-app-layout>
+
+<a href="{{ route('mahasiswa.print') }}" target="_blank"
+   Export PDF
+</a>
+
+<a href="{{ url('mahasiswa/export.csv') }}" target="_blank"
+   Export Excel
+</a>
+</body>
+</html>

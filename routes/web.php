@@ -38,3 +38,11 @@ Route::middleware('auth')->group(function () {
 });
 
 require __DIR__.'/auth.php';
+
+// proteksi halaman mahasiswa
+Route::middleware(['auth'])->group(function () {
+    
+   Route::get('/mahasiswa/export-csv', [MahasiswaController::class, 'exportCSV'])->name('mahasiswa.export.csv');
+   Route::get('/mahasiswa/print', [MahasiswaController::class, 'print'])->name('mahasiswa.print');
+   Route::reource('mahasiswa', MahasiswaController::class);
+});
